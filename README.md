@@ -11,7 +11,7 @@ first. Then install Rules from [npm](https://www.npmjs.com/package/@morozinc/ope
 and keep both plugins enabled in OpenCode Desktop V2:
 
 ```sh
-opencode plugin add @morozinc/opencode-tencentdb-rules-plugin@0.1.0
+opencode plugin add @morozinc/opencode-tencentdb-rules-plugin@0.1.1
 ```
 
 ## Usage
