@@ -1,5 +1,5 @@
+import { TencentMemory } from "@morozinc/opencode-tencentdb-plugin/rpc";
 import { Plugin } from "@opencode/plugin";
-import { TencentMemory } from "opencode-tencentdb-plugin/rpc";
 import { Rules, fields, pluginID, type RuleBundle, type Scope } from "./rpc.js";
 import { exportLegacyRules } from "./legacy.js";
 

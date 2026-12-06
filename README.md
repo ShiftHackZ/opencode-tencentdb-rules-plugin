@@ -4,6 +4,16 @@ Edit global and project rules in OpenCode Desktop. This plugin is the editor.
 [TencentDB Memory](https://github.com/ShiftHackZ/opencode-tencentdb-plugin) stores the rules and
 supplies them to the agent.
 
+## Quick install
+
+Complete the [TencentDB Memory setup](https://github.com/ShiftHackZ/opencode-tencentdb-plugin#quick-install)
+first. Then install Rules from [npm](https://www.npmjs.com/package/@morozinc/opencode-tencentdb-rules-plugin)
+and keep both plugins enabled in OpenCode Desktop V2:
+
+```sh
+opencode plugin add @morozinc/opencode-tencentdb-rules-plugin@0.1.0
+```
+
 ## Usage
 
 - Open **Settings > Rules** or run **Open Global Rules** for instructions that
@@ -36,14 +46,14 @@ Compare them with the current rules before importing. For a `source:` or `id:`
 scope, identify the original project directory first. Resolve conflicting
 copies before importing them.
 
-## Install
+## Build from source
 
-Requires OpenCode V2 and `opencode-tencentdb-plugin`. Clone both repositories
-into the same parent directory. The Rules build uses the TencentDB Memory
-checkout as a local dependency.
+To build from source, clone both repositories into the same parent directory.
+The Rules build uses the TencentDB Memory checkout.
 
 ```sh
-npm install
+npm ci --prefix ../opencode-tencentdb-plugin
+npm ci
 npm run build
 npm run check
 ```

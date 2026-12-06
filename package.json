@@ -1,6 +1,18 @@
 {
-  "name": "opencode-tencentdb-rules-plugin",
+  "name": "@morozinc/opencode-tencentdb-rules-plugin",
   "version": "0.1.0",
+  "license": "MIT",
+  "repository": "git+https://github.com/ShiftHackZ/opencode-tencentdb-rules-plugin.git",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tencentdb",
+    "rules"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "description": "Manage and apply standing global and project rules in OpenCode V2.",
   "type": "module",
   "exports": {
@@ -13,19 +25,23 @@
   },
   "files": [
     "src",
-    "dist"
+    "dist",
+    "docs/screenshots"
   ],
   "scripts": {
     "build": "node scripts/build.mjs && vite build",
     "check": "tsc --noEmit",
-    "prepack": "npm run build"
+    "prepack": "npm run build && npm run check"
   },
   "dependencies": {
     "@opencode/plugin": "2.4.3",
-    "opencode-tencentdb-plugin": "file:../opencode-tencentdb-plugin",
     "zod": "^4.0.0"
   },
+  "peerDependencies": {
+    "@morozinc/opencode-tencentdb-plugin": "^0.1.0"
+  },
   "devDependencies": {
+    "@morozinc/opencode-tencentdb-plugin": "file:../opencode-tencentdb-plugin",
     "@types/node": "^22.0.0",
     "esbuild": "^0.28.2",
     "solid-js": "^1.9.0",

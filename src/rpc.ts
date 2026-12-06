@@ -6,7 +6,7 @@ import {
   ruleList,
   ruleView,
   rulesHistory,
-} from "opencode-tencentdb-plugin/rpc";
+} from "@morozinc/opencode-tencentdb-plugin/rpc";
 
 export const pluginID = "opencode-tencentdb-rules-plugin";
 
