@@ -1,0 +1,39 @@
+{
+  "name": "opencode-tencentdb-rules-plugin",
+  "version": "0.1.0",
+  "description": "Manage and apply standing global and project rules in OpenCode V2.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./gui-experimental": "./dist/gui-experimental.cjs",
+    "./rpc": {
+      "types": "./src/rpc.ts",
+      "default": "./dist/rpc.mjs"
+    }
+  },
+  "files": [
+    "src",
+    "dist"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs && vite build",
+    "check": "tsc --noEmit",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.4.3",
+    "opencode-tencentdb-plugin": "file:../opencode-tencentdb-plugin",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.28.2",
+    "solid-js": "^1.9.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0",
+    "vite-plugin-solid": "^2.11.0"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
